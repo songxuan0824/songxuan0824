@@ -1,7 +1,7 @@
 # Wenxuan Song · 宋文轩
 
 **AI Research & Engineering**  
-Multimodal reasoning · World models · Embodied AI
+World Models · Multimodal Learning · Physical AI · Physics-Based Simulation
 
 [Website](https://songxuan0824.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=YXTEq-kAAAAJ&hl=en)
 
@@ -9,14 +9,14 @@ Multimodal reasoning · World models · Embodied AI
 
 I am an undergraduate at **Tsinghua University**, where I joined the **Tsien Hsue-shen Elite Class in Mechanics**. I was a visiting student at **HKUST** in July–August 2026. I have been an intern at **TensorWorld** since September 2026.
 
-My interests span AI research and engineering, with a focus on connecting perception, reasoning, and action.
+I’m interested in how agents can learn from what they see and predict what will happen when they act.
 
 ## Research Interests
 
-- **Multimodal Reasoning** — reasoning across visual and language inputs.
-- **Visual CoT** — visual chain-of-thought and grounded intermediate reasoning.
-- **World Models** — learning world dynamics for prediction and planning.
-- **Embodied AI / Action-Conditioned World Models** — connecting perception and action to model how environments evolve.
+- **World Models** — predicting how different actions change a scene to help agents plan.
+- **Multimodal Learning** — combining video and language to reason about events as they unfold.
+- **Physical AI** — helping robots adapt their actions to feedback from the physical world.
+- **Physics-Based Simulation** — modeling how contact and friction affect object motion.
 
 ## Selected Publications
 
